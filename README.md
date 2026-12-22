@@ -55,69 +55,69 @@ The global Managed DNS services market is estimated at **$1.5B–$2.5B+** (growi
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[CoreDNS (`coredns/coredns`)](https://github.com/coredns/coredns)** [![GitHub stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
+- **[CoreDNS (`coredns/coredns`)](https://github.com/coredns/coredns)** [![GitHub_Stars](https://img.shields.io/github/stars/coredns/coredns?style=social&color=white)](https://github.com/coredns/coredns/stargazers)  
   CNCF graduated Go-based DNS server chaining modular plugins for Kubernetes service discovery, etcd/file/SQL authoritative zones, Prometheus metrics, and DNS-over-TLS/gRPC.
 
-- **[ExternalDNS (`kubernetes-sigs/external-dns`)](https://github.com/kubernetes-sigs/external-dns)** [![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/external-dns?style=social&color=white)](https://github.com/kubernetes-sigs/external-dns/stargazers)  
+- **[ExternalDNS (`kubernetes-sigs/external-dns`)](https://github.com/kubernetes-sigs/external-dns)** [![GitHub_Stars](https://img.shields.io/github/stars/kubernetes-sigs/external-dns?style=social&color=white)](https://github.com/kubernetes-sigs/external-dns/stargazers)  
   Kubernetes SIGs project that automatically synchronizes exposed Kubernetes Services and Ingresses with external authoritative DNS providers.
 
-- **[miekg/dns (`miekg/dns`)](https://github.com/miekg/dns)** [![GitHub stars](https://img.shields.io/github/stars/miekg/dns?style=social&color=white)](https://github.com/miekg/dns/stargazers)  
+- **[miekg/dns (`miekg/dns`)](https://github.com/miekg/dns)** [![GitHub_Stars](https://img.shields.io/github/stars/miekg/dns?style=social&color=white)](https://github.com/miekg/dns/stargazers)  
   The foundational Go DNS library powering CoreDNS and many custom authoritative/recursive DNS servers and clients.
 
-- **[doggo (`mr-karan/doggo`)](https://github.com/mr-karan/doggo)** [![GitHub stars](https://img.shields.io/github/stars/mr-karan/doggo?style=social&color=white)](https://github.com/mr-karan/doggo/stargazers)  
+- **[doggo (`mr-karan/doggo`)](https://github.com/mr-karan/doggo)** [![GitHub_Stars](https://img.shields.io/github/stars/mr-karan/doggo?style=social&color=white)](https://github.com/mr-karan/doggo/stargazers)  
   Modern CLI DNS client written in Go with human-readable and JSON output, supporting DoH, DoT, DoQ, and DNSSEC debugging.
 
-- **[PowerDNS Authoritative Server (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
+- **[PowerDNS Authoritative Server (`PowerDNS/pdns`)](https://github.com/PowerDNS/pdns)** [![GitHub_Stars](https://img.shields.io/github/stars/PowerDNS/pdns?style=social&color=white)](https://github.com/PowerDNS/pdns/stargazers)  
   Industry-standard GPL-2.0 authoritative name server supporting SQL (PostgreSQL, MySQL, SQLite), LDAP, and LMDB backends, REST APIs, automated DNSSEC, and GeoIP routing.
 
-- **[DNSControl (`StackExchange/dnscontrol`)](https://github.com/StackExchange/dnscontrol)** [![GitHub stars](https://img.shields.io/github/stars/StackExchange/dnscontrol?style=social&color=white)](https://github.com/StackExchange/dnscontrol/stargazers)  
+- **[DNSControl (`StackExchange/dnscontrol`)](https://github.com/StackExchange/dnscontrol)** [![GitHub_Stars](https://img.shields.io/github/stars/StackExchange/dnscontrol?style=social&color=white)](https://github.com/StackExchange/dnscontrol/stargazers)  
   MIT-licensed opinionated Infrastructure-as-Code tool by Stack Exchange syncing declarative JavaScript DNS configs simultaneously across Cloudflare, Route 53, PowerDNS, BIND, and 30+ providers.
 
-- **[OctoDNS (`octodns/octodns`)](https://github.com/octodns/octodns)** [![GitHub stars](https://img.shields.io/github/stars/octodns/octodns?style=social&color=white)](https://github.com/octodns/octodns/stargazers)  
+- **[OctoDNS (`octodns/octodns`)](https://github.com/octodns/octodns)** [![GitHub_Stars](https://img.shields.io/github/stars/octodns/octodns?style=social&color=white)](https://github.com/octodns/octodns/stargazers)  
   GitHub's open-source Python DNS-as-Code framework managing multi-provider authoritative DNS zones from YAML files with safe dry-run diffs and multi-CDN failover.
 
-- **[PowerDNS-Admin (`PowerDNS-Admin/PowerDNS-Admin`)](https://github.com/PowerDNS-Admin/PowerDNS-Admin)** [![GitHub stars](https://img.shields.io/github/stars/PowerDNS-Admin/PowerDNS-Admin?style=social&color=white)](https://github.com/PowerDNS-Admin/PowerDNS-Admin/stargazers)  
+- **[PowerDNS-Admin (`PowerDNS-Admin/PowerDNS-Admin`)](https://github.com/PowerDNS-Admin/PowerDNS-Admin)** [![GitHub_Stars](https://img.shields.io/github/stars/PowerDNS-Admin/PowerDNS-Admin?style=social&color=white)](https://github.com/PowerDNS-Admin/PowerDNS-Admin/stargazers)  
   Full-featured web-based DNS control panel for PowerDNS Authoritative Server with RBAC, SAML/OAuth, and zone templating.
 
-- **[q (`natesales/q`)](https://github.com/natesales/q)** [![GitHub stars](https://img.shields.io/github/stars/natesales/q?style=social&color=white)](https://github.com/natesales/q/stargazers)  
+- **[q (`natesales/q`)](https://github.com/natesales/q)** [![GitHub_Stars](https://img.shields.io/github/stars/natesales/q?style=social&color=white)](https://github.com/natesales/q/stargazers)  
   Tiny, feature-rich command-line DNS client supporting DNS-over-QUIC, DoH, DoT, DNSSEC, and structured JSON output.
 
-- **[ExaBGP (`Exa-Networks/exabgp`)](https://github.com/Exa-Networks/exabgp)** [![GitHub stars](https://img.shields.io/github/stars/Exa-Networks/exabgp?style=social&color=white)](https://github.com/Exa-Networks/exabgp/stargazers)  
+- **[ExaBGP (`Exa-Networks/exabgp`)](https://github.com/Exa-Networks/exabgp)** [![GitHub_Stars](https://img.shields.io/github/stars/Exa-Networks/exabgp?style=social&color=white)](https://github.com/Exa-Networks/exabgp/stargazers)  
   BGP Swiss army knife used to announce Anycast BGP IP prefixes across distributed authoritative DNS nodes with automated health-check withdrawal.
 
-- **[DNSViz (`dnsviz/dnsviz`)](https://github.com/dnsviz/dnsviz)** [![GitHub stars](https://img.shields.io/github/stars/dnsviz/dnsviz?style=social&color=white)](https://github.com/dnsviz/dnsviz/stargazers)  
+- **[DNSViz (`dnsviz/dnsviz`)](https://github.com/dnsviz/dnsviz)** [![GitHub_Stars](https://img.shields.io/github/stars/dnsviz/dnsviz?style=social&color=white)](https://github.com/dnsviz/dnsviz/stargazers)  
   Tool suite for visualizing and auditing DNSSEC authentication chains and zone configuration health.
 
-- **[BIND 9 (`isc-projects/bind9`)](https://github.com/isc-projects/bind9)** [![GitHub stars](https://img.shields.io/github/stars/isc-projects/bind9?style=social&color=white)](https://github.com/isc-projects/bind9/stargazers)  
+- **[BIND 9 (`isc-projects/bind9`)](https://github.com/isc-projects/bind9)** [![GitHub_Stars](https://img.shields.io/github/stars/isc-projects/bind9?style=social&color=white)](https://github.com/isc-projects/bind9/stargazers)  
   Internet Systems Consortium's (ISC) foundational MPL-2.0 DNS suite providing full-featured authoritative zones, inline DNSSEC signing, Catalog Zones, and RPZ.
 
-- **[deSEC Stack (`desec-io/desec-stack`)](https://github.com/desec-io/desec-stack)** [![GitHub stars](https://img.shields.io/github/stars/desec-io/desec-stack?style=social&color=white)](https://github.com/desec-io/desec-stack/stargazers)  
+- **[deSEC Stack (`desec-io/desec-stack`)](https://github.com/desec-io/desec-stack)** [![GitHub_Stars](https://img.shields.io/github/stars/desec-io/desec-stack?style=social&color=white)](https://github.com/desec-io/desec-stack/stargazers)  
   Open-source, security-first authoritative DNS hosting stack with REST API, automated DNSSEC, and Dockerized deployment.
 
-- **[NSD - Name Server Daemon (`NLnetLabs/nsd`)](https://github.com/NLnetLabs/nsd)** [![GitHub stars](https://img.shields.io/github/stars/NLnetLabs/nsd?style=social&color=white)](https://github.com/NLnetLabs/nsd/stargazers)  
+- **[NSD - Name Server Daemon (`NLnetLabs/nsd`)](https://github.com/NLnetLabs/nsd)** [![GitHub_Stars](https://img.shields.io/github/stars/NLnetLabs/nsd?style=social&color=white)](https://github.com/NLnetLabs/nsd/stargazers)  
   BSD-licensed authoritative-only, high-performance DNS server by NLnet Labs powering root and top-level domain (TLD) name servers worldwide.
 
-- **[gdnsd (`gdnsd/gdnsd`)](https://github.com/gdnsd/gdnsd)** [![GitHub stars](https://img.shields.io/github/stars/gdnsd/gdnsd?style=social&color=white)](https://github.com/gdnsd/gdnsd/stargazers)  
+- **[gdnsd (`gdnsd/gdnsd`)](https://github.com/gdnsd/gdnsd)** [![GitHub_Stars](https://img.shields.io/github/stars/gdnsd/gdnsd?style=social&color=white)](https://github.com/gdnsd/gdnsd/stargazers)  
   High-performance authoritative-only DNS server written in C with built-in GeoIP, weighted round-robin, and health-checked failover.
 
-- **[Zonemaster (`zonemaster/zonemaster`)](https://github.com/zonemaster/zonemaster)** [![GitHub stars](https://img.shields.io/github/stars/zonemaster/zonemaster?style=social&color=white)](https://github.com/zonemaster/zonemaster/stargazers)  
+- **[Zonemaster (`zonemaster/zonemaster`)](https://github.com/zonemaster/zonemaster)** [![GitHub_Stars](https://img.shields.io/github/stars/zonemaster/zonemaster?style=social&color=white)](https://github.com/zonemaster/zonemaster/stargazers)  
   Open-source DNS delegation and DNSSEC quality validation suite maintained by AFNIC and The Swedish Internet Foundation.
 
-- **[dnsperf (`DNS-OARC/dnsperf`)](https://github.com/DNS-OARC/dnsperf)** [![GitHub stars](https://img.shields.io/github/stars/DNS-OARC/dnsperf?style=social&color=white)](https://github.com/DNS-OARC/dnsperf/stargazers)  
+- **[dnsperf (`DNS-OARC/dnsperf`)](https://github.com/DNS-OARC/dnsperf)** [![GitHub_Stars](https://img.shields.io/github/stars/DNS-OARC/dnsperf?style=social&color=white)](https://github.com/DNS-OARC/dnsperf/stargazers)  
   Industry-standard open-source authoritative DNS benchmarking tool measuring maximum queries-per-second (QPS), latency distributions, and packet loss.
 
-- **[Knot DNS (`CZ-NIC/knot`)](https://github.com/CZ-NIC/knot)** [![GitHub stars](https://img.shields.io/github/stars/CZ-NIC/knot?style=social&color=white)](https://github.com/CZ-NIC/knot/stargazers)  
+- **[Knot DNS (`CZ-NIC/knot`)](https://github.com/CZ-NIC/knot)** [![GitHub_Stars](https://img.shields.io/github/stars/CZ-NIC/knot?style=social&color=white)](https://github.com/CZ-NIC/knot/stargazers)  
   High-performance, multi-threaded open-source authoritative DNS server developed by CZ.NIC featuring automatic DNSSEC signing, Zone-as-Code, and XDP/eBPF packet acceleration.
 
-- **[nsedit (`tuxis-ie/nsedit`)](https://github.com/tuxis-ie/nsedit)** [![GitHub stars](https://img.shields.io/github/stars/tuxis-ie/nsedit?style=social&color=white)](https://github.com/tuxis-ie/nsedit/stargazers)  
+- **[nsedit (`tuxis-ie/nsedit`)](https://github.com/tuxis-ie/nsedit)** [![GitHub_Stars](https://img.shields.io/github/stars/tuxis-ie/nsedit?style=social&color=white)](https://github.com/tuxis-ie/nsedit/stargazers)  
   Lightweight PHP/JavaScript web interface for managing PowerDNS authoritative zones via REST API.
 
-- **[OpenDNSSEC (`opendnssec/opendnssec`)](https://github.com/opendnssec/opendnssec)** [![GitHub stars](https://img.shields.io/github/stars/opendnssec/opendnssec?style=social&color=white)](https://github.com/opendnssec/opendnssec/stargazers)  
+- **[OpenDNSSEC (`opendnssec/opendnssec`)](https://github.com/opendnssec/opendnssec)** [![GitHub_Stars](https://img.shields.io/github/stars/opendnssec/opendnssec?style=social&color=white)](https://github.com/opendnssec/opendnssec/stargazers)  
   Turnkey open-source DNSSEC signer and key management system integrating with HSMs (PKCS#11) for automated zone signing.
 
-- **[Yadifa (`yadifa/yadifa`)](https://github.com/yadifa/yadifa)** [![GitHub stars](https://img.shields.io/github/stars/yadifa/yadifa?style=social&color=white)](https://github.com/yadifa/yadifa/stargazers)  
+- **[Yadifa (`yadifa/yadifa`)](https://github.com/yadifa/yadifa)** [![GitHub_Stars](https://img.shields.io/github/stars/yadifa/yadifa?style=social&color=white)](https://github.com/yadifa/yadifa/stargazers)  
   Lightweight, multi-threaded BSD-licensed authoritative DNS server written in C by EURid with low memory footprint and dynamic zone updates.
 
 **Frameworks for building custom systems**: Combine **PowerDNS Authoritative** or **Knot DNS** (with **PowerDNS-Admin** for multi-tenant UI/APIs) with **DNSControl / OctoDNS** (for GitOps zone management), **ExternalDNS** (for Kubernetes), and **ExaBGP** for a carrier-grade, self-hosted Anycast authoritative DNS platform.
